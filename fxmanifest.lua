@@ -15,6 +15,7 @@ dependency 'kora_core'
 dependency 'kora_inventory'
 dependency 'kora_multijob'
 dependency 'kora_banking'
+dependency 'kora_target'
 
 shared_scripts {
     '@kora_lib/init.lua',
