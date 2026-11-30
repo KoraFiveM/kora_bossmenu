@@ -1,6 +1,6 @@
 # kora_bossmenu agent guide
 
-kora_bossmenu is the Kora job/gang management console (applications, roster, ranks, bonuses, boss stash, activity log) built on kora_lib AppShell, with society money delegated to kora_banking and a `qb-management` compatibility surface. Layout: `fxmanifest.lua`, `shared.lua` (Config), `types.lua` (LuaLS export contract), `server/schema.lua` + `server/main.lua` (storage, permission checks, callbacks, exports), `client/main.lua` (AppShell app, application form, target points, client exports), `test/` and `tests/*.feature` (contracts and QA scenarios), `web/` (legacy UI, not loaded).
+kora_bossmenu is the Kora job/gang management console (applications, roster, ranks, bonuses, boss stash, activity log) built on kora_lib AppShell, with society money delegated to kora_banking and a `qb-management` compatibility surface. Layout: `fxmanifest.lua`, `shared.lua` (Config), `types.lua` (LuaLS export contract), `server/schema.lua` + `server/main.lua` (storage, permission checks, callbacks, exports), `client/main.lua` (AppShell app, application form, target points, client exports), `.workspace/test/` and `tests/*.feature` (contracts and QA scenarios), `web/` (legacy UI, not loaded).
 
 ## Documentation
 
@@ -12,7 +12,7 @@ Docs rules: plain Markdown with `title`/`sidebar_position` front matter (no `id`
 
 ## Shared contribution standards
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before editing. Humans and agents follow
+Read [CONTRIBUTING.md](.github/CONTRIBUTING.md) before editing. Humans and agents follow
 the same Kora standards and self-contained local Lua checks. Preserve the domain
 constraints above and in module guides; record policy conflicts explicitly.
 

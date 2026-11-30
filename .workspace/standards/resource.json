@@ -18,15 +18,15 @@
       "fxmanifest.lua"
     ],
     "test": [
-      "test/client.lua",
-      "test/contracts.lua",
-      "test/server.lua"
+      ".workspace/test/client.lua",
+      ".workspace/test/contracts.lua",
+      ".workspace/test/server.lua"
     ]
   },
   "exclude": [
     ".git/*",
     ".github/*",
-    ".standards/*",
+    ".workspace/standards/*",
     "node_modules/*",
     "**/node_modules/*",
     "vendor/*",
