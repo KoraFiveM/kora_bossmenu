@@ -1,4 +1,4 @@
-local root = debug.getinfo(1, 'S').source:sub(2):match('(.*/)') .. '../'
+local root = debug.getinfo(1, 'S').source:sub(2):match('(.*/)') .. '../../'
 local events, registeredExports, serverCalls, targetZones = {}, {}, {}, {}
 local appDefinitions, openedApps, inputDialogs, notifications = {}, {}, {}, {}
 local rawCallbacks, directMessages, focusChanges, directCloses = 0, 0, 0, 0
