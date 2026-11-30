@@ -37,7 +37,7 @@ Kora Bossmenu is a management console for jobs and gangs: a boss reviews applica
    name 'kora_bossmenu'
    -- Legacy qb-management exports (AddMoney, GetAccount, Add/RemoveBossMenuItem, ...).
    provide 'qb-management'
-   author 'qbcore2'
+   author 'Jamie'
    version '0.2.0'
    description 'Job management, applications, employee roster, stash and bonuses for kora_core'
 
