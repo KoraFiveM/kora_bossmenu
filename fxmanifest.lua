@@ -6,7 +6,7 @@ name 'kora_bossmenu'
 -- Legacy qb-management exports (AddMoney, GetAccount, Add/RemoveBossMenuItem, ...).
 provide 'qb-management'
 author 'Kora'
-version '0.2.2'
+version '1.0.0'
 description 'Job management, applications, employee roster, stash and bonuses for kora_core'
 
 dependency 'kora_lib'
@@ -15,6 +15,7 @@ dependency 'kora_core'
 dependency 'kora_inventory'
 dependency 'kora_multijob'
 dependency 'kora_banking'
+dependency 'kora_target'
 
 shared_scripts {
     '@kora_lib/init.lua',

@@ -45,6 +45,21 @@ stash action closes AppShell before handing focus to kora_inventory.
 The old `web/` source and build are retained temporarily for parity review, but
 they are no longer loaded by the resource manifest.
 
+## Install
+
+1. Install with the [Kora installer](https://github.com/KoraFiveM/kora-installer) or the [txAdmin recipe](https://github.com/KoraFiveM/txAdminRecipe), or copy this folder into your `resources` directory.
+2. Make sure its dependencies start first: `kora_lib`, `kora_sql`, `kora_core`, `kora_inventory`, `kora_multijob`, `kora_banking`, `kora_target`.
+3. Add `ensure kora_bossmenu` to your `server.cfg`. The `kora_bossmenu_jobs` table is created on first start.
+
+## Configuration
+
+Edit `shared.lua`:
+
+- `Config.stash`: boss stash `slots` and `maxWeight`.
+- `Config.maxQuestions` / `Config.maxLogs`: limits for application questions and the activity log.
+- `Config.Menus`: the `job` and `gang` boss-menu points (coordinates) per job or gang name.
+- `Config.defaultQuestions`: the application form a new job starts with.
+
 Full documentation: see [docs/](docs/index.md).
 
 Documentation: see `docs/` (start at `docs/index.md`).
