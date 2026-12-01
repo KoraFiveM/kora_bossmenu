@@ -65,8 +65,6 @@ Edit `shared.lua`:
 
 Full documentation: see [.workspace/docs/](.workspace/docs/index.md).
 
-Documentation: see `.workspace/docs/` (start at `.workspace/docs/index.md`).
-
 ## Compatibility
 
 For scripts that expect `qb-management` / `qb-bossmenu`, this resource `provide`s `qb-management` and keeps the
