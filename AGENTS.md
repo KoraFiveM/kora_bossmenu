@@ -1,6 +1,6 @@
 # kora_bossmenu agent guide
 
-kora_bossmenu is the Kora job/gang management console (applications, roster, ranks, bonuses, boss stash, activity log) built on kora_lib AppShell, with society money delegated to kora_banking and a `qb-management` compatibility surface. Layout: `fxmanifest.lua`, `shared.lua` (Config), `types.lua` (LuaLS export contract), `server/schema.lua` + `server/main.lua` (storage, permission checks, callbacks, exports), `client/main.lua` (AppShell app, application form, target points, client exports), `.workspace/test/` and `tests/*.feature` (contracts and QA scenarios), `web/` (legacy UI, not loaded).
+kora_bossmenu is the Kora job/gang management console (applications, roster, ranks, bonuses, boss stash, activity log) built on kora_lib AppShell, with society money delegated to kora_banking and a `qb-management` compatibility surface. Layout: `fxmanifest.lua`, `shared.lua` (Config), `types.lua` (LuaLS export contract), `server/schema.lua` + `server/main.lua` (storage, permission checks, callbacks, exports), `client/main.lua` (AppShell app, application form, target points, client exports), `.workspace/test/` (contracts), `web/` (legacy UI, not loaded).
 
 ## Documentation
 
@@ -10,7 +10,7 @@ When you add, change, or remove a feature, config option, command, export, event
 
 Docs rules: plain Markdown with `title`/`sidebar_position` front matter (no `id`/`slug`), relative links only between docs pages, assets inside `.workspace/docs/`, fenced code blocks with a language, and no raw `<`, `>`, `{`, `}` outside code (pages are parsed as MDX). The release version comes from `fxmanifest.lua`'s `version` field.
 
-Docs live in `.workspace/docs/`, kora_qa scenarios in `.workspace/qa/`. Release notes live in `.workspace/CHANGELOG.md` and `.workspace/patchnotes.md`; the version check is `server/kora_versioncheck.lua`.
+Docs live in `.workspace/docs/`. Release notes live in `.workspace/CHANGELOG.md` and `.workspace/patchnotes.md`; the version check is `server/kora_versioncheck.lua`.
 
 ## Shared contribution standards
 
