@@ -63,9 +63,9 @@ Edit `shared.lua`:
 - `Config.Menus`: the `job` and `gang` boss-menu points (coordinates) per job or gang name.
 - `Config.defaultQuestions`: the application form a new job starts with.
 
-Full documentation: see [docs/](docs/index.md).
+Full documentation: see [.workspace/docs/](.workspace/docs/index.md).
 
-Documentation: see `docs/` (start at `docs/index.md`).
+Documentation: see `.workspace/docs/` (start at `.workspace/docs/index.md`).
 
 ## Compatibility
 
