@@ -60,9 +60,6 @@ Kora Bossmenu is a management console for jobs and gangs: a boss reviews applica
    files {
        'types.lua',
    }
-
-   -- kora_qa: Gherkin test scenarios (converted legacy tests), see [kora]/kora_qa/README.md
-   qa_feature '.workspace/qa/*.feature'
    ```
 
 5. **Tables are created for you** — On start the server script waits up to 60 seconds for Kora SQL, then calls `Kora.sql.ensureTables(KoraBossmenuSchema)` to create `kora_bossmenu_jobs`. There is no SQL file to import. Until this finishes the menu refuses every action with `Boss menu storage is still starting.`
