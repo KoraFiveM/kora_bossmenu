@@ -4,11 +4,13 @@ kora_bossmenu is the Kora job/gang management console (applications, roster, ran
 
 ## Documentation
 
-User-facing documentation lives in `docs/` (Markdown, published via the Kora Docusaurus site, kora_docs_next). Read `docs/index.md` first (hub with a documentation map). Layout: `index.md` (overview and map), `installation.md`, `how-to-use.md`, `commands.md` (no commands exist), `management-menu.md`, `applications.md`, `compatibility.md`, `troubleshooting.md`, and `api/` (`server-exports.md`, `client-exports.md`, `events.md` incl. internal callbacks, `configuration.md` for `shared.lua`, `data.md` for `kora_bossmenu_jobs`). Update the page that matches the change.
+User-facing documentation lives in `.workspace/docs/` (Markdown, published via the Kora Docusaurus site, kora_docs_next). Read `.workspace/docs/index.md` first (hub with a documentation map). Layout: `index.md` (overview and map), `installation.md`, `how-to-use.md`, `commands.md` (no commands exist), `management-menu.md`, `applications.md`, `compatibility.md`, `troubleshooting.md`, and `api/` (`server-exports.md`, `client-exports.md`, `events.md` incl. internal callbacks, `configuration.md` for `shared.lua`, `data.md` for `kora_bossmenu_jobs`). Update the page that matches the change.
 
-When you add, change, or remove a feature, config option, command, export, event, item, permission, or database table/column, update the matching page in `docs/` in the same change. Keep docs accurate to the code; do not document behaviour that does not exist.
+When you add, change, or remove a feature, config option, command, export, event, item, permission, or database table/column, update the matching page in `.workspace/docs/` in the same change. Keep docs accurate to the code; do not document behaviour that does not exist.
 
-Docs rules: plain Markdown with `title`/`sidebar_position` front matter (no `id`/`slug`), relative links only between docs pages, assets inside `docs/`, fenced code blocks with a language, and no raw `<`, `>`, `{`, `}` outside code (pages are parsed as MDX). The release version comes from `fxmanifest.lua`'s `version` field.
+Docs rules: plain Markdown with `title`/`sidebar_position` front matter (no `id`/`slug`), relative links only between docs pages, assets inside `.workspace/docs/`, fenced code blocks with a language, and no raw `<`, `>`, `{`, `}` outside code (pages are parsed as MDX). The release version comes from `fxmanifest.lua`'s `version` field.
+
+Docs live in `.workspace/docs/`, kora_qa scenarios in `.workspace/qa/`. Release notes live in `.workspace/CHANGELOG.md` and `.workspace/patchnotes.md`; the version check is `server/kora_versioncheck.lua`.
 
 ## Shared contribution standards
 
