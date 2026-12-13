@@ -7,7 +7,12 @@ KoraBossmenuSchema = {
             { name = 'questions', type = 'longtext' },
             { name = 'applicants', type = 'longtext' },
             { name = 'logs', type = 'longtext' },
-            { name = 'updated_at', type = 'timestamp', default = { raw = 'CURRENT_TIMESTAMP' }, on_update = 'CURRENT_TIMESTAMP' },
+            {
+                name = 'updated_at',
+                type = 'timestamp',
+                default = { raw = 'CURRENT_TIMESTAMP' },
+                on_update = 'CURRENT_TIMESTAMP',
+            },
         },
         primary = { 'job' },
     },

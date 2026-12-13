@@ -1,34 +1,34 @@
-fx_version 'cerulean'
-game 'gta5'
-lua54 'yes'
+fx_version('cerulean')
+game('gta5')
+lua54('yes')
 
-name 'kora_bossmenu'
+name('kora_bossmenu')
 -- Legacy qb-management exports (AddMoney, GetAccount, Add/RemoveBossMenuItem, ...).
-provide 'qb-management'
-author 'Kora'
-version '1.0.0'
-description 'Job management, applications, employee roster, stash and bonuses for kora_core'
+provide('qb-management')
+author('Kora')
+version('1.0.0')
+description('Job management, applications, employee roster, stash and bonuses for kora_core')
 
-dependency 'kora_lib'
-dependency 'kora_sql'
-dependency 'kora_core'
-dependency 'kora_inventory'
-dependency 'kora_multijob'
-dependency 'kora_banking'
-dependency 'kora_target'
+dependency('kora_lib')
+dependency('kora_sql')
+dependency('kora_core')
+dependency('kora_inventory')
+dependency('kora_multijob')
+dependency('kora_banking')
+dependency('kora_target')
 
-shared_scripts {
+shared_scripts({
     '@kora_lib/init.lua',
     '@kora_core/init.lua',
     'shared.lua',
-}
+})
 
-server_scripts { '@kora_sql/init.lua', 'server/schema.lua', 'server/main.lua' }
-client_script 'client/main.lua'
+server_scripts({ '@kora_sql/init.lua', 'server/schema.lua', 'server/main.lua' })
+client_script('client/main.lua')
 
-files {
+files({
     'types.lua',
     'locales/*.lua',
-}
+})
 
-server_script 'server/kora_versioncheck.lua'
+server_script('server/kora_versioncheck.lua')
