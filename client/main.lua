@@ -92,7 +92,10 @@ local function applicationFields(questions)
             maxLength = kind == 'textarea' and 1000 or 250,
             options = kind == 'select'
                     and {
-                        { value = Kora.lang('bossmenu.application.yes'), label = Kora.lang('bossmenu.application.yes') },
+                        {
+                            value = Kora.lang('bossmenu.application.yes'),
+                            label = Kora.lang('bossmenu.application.yes'),
+                        },
                         { value = Kora.lang('bossmenu.application.no'), label = Kora.lang('bossmenu.application.no') },
                     }
                 or nil,
